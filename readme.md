@@ -1,6 +1,14 @@
 📝 Resumo do Projeto: Cliente/Servidor FTP
 O projeto consiste em uma solução completa de transferência de arquivos utilizando o protocolo FTP (File Transfer Protocol), estruturada em duas frentes: um Servidor que gerencia permissões e armazenamento, e um Cliente com interface gráfica para o usuário final.
 
+Bibliotecas necessárias
+
+Biblioteca	 Tipo	    Função
+pyftpdlib	 Externa	Motor do Servidor FTP
+ftplib	     Nativa	    Comandos do Cliente
+tkinter 	 Nativa	    Interface Gráfica
+os	         Nativa	    Caminhos de arquivos
+
 ⚙️ Arquitetura da Solução
 Modelo: Cliente-Servidor (TCP/IP).
 
